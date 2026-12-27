@@ -1,0 +1,5 @@
+FLOWOPS SAMPLE POLICY
+HR onboarding: Managers should confirm identity documents, signed offer letter, emergency contact and equipment request before marking onboarding complete.
+Finance invoices: Check supplier name, invoice number, invoice date, tax details, arithmetic and duplicate invoice risk. Finance approval is required before any payment process. This demo never sends money.
+IT support: Record incident category, impact, urgency, affected device and troubleshooting already attempted. Escalate security incidents to an administrator.
+Customer support: Acknowledge the customer, verify the issue, use only approved refund and service policies, and obtain human approval before sending external communication.
