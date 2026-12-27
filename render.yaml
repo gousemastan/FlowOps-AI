@@ -10,6 +10,9 @@ services:
   - type: web
     name: flowops-api
     runtime: python
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.11"
     plan: free
     region: singapore
     rootDir: backend
