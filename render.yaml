@@ -36,10 +36,8 @@ services:
       - key: MAX_UPLOAD_MB
         value: "10"
 
-  - type: web
+  - type: static
     name: flowops-frontend
-    runtime: static
-    plan: free
     rootDir: frontend
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
